@@ -88,7 +88,7 @@ defmodule Librecov.Mixfile do
       {:ueberauth, "~> 0.7"},
       {:ueberauth_github,
        github: "ueberauth/ueberauth_github", ref: "0617af32b52b77e64f261da36b13b5c5d1616ab1"},
-      {:ueberauth_identity, "~> 0.4"},
+      {:ueberauth_identity, "~> 0.5"},
       {:guardian, "~> 2.2"},
       {:guardian_db, "~> 2.1"},
       {:guardian_phoenix, "~> 2.0"},
