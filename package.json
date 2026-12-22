@@ -38,7 +38,7 @@
     "popper.js": "^1.16.1",
     "prettier": "^2.3.2",
     "prettier-config-standard": "^4.0.0",
-    "sass": "^1.38.1",
+    "sass": "^2.0.0",
     "ts-node": "^10.4.0"
   },
   "prettier": "prettier-config-standard",
